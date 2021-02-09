@@ -33,7 +33,7 @@ _Python_ is either not installed or the system variable path has not been set pr
 
 - Follow the steps in [this tutorial](https://datatofish.com/add-python-to-windows-path/) to add _Python_ to your windows path
 
-- It could also be that _Python_ will open in your Microsoft app store, if that's the case you will need to change the application execution aliases. Link to instructions can be found [here](https://superuser.com/questions/1437590/typing-python-on-windows-10-version-1903-command-prompt-opens-microsoft-stor)
+- It could also be that _Python_ will open in your _Microsoft app store_, if that's the case you will need to change the application execution aliases. Link to instructions can be found [here](https://superuser.com/questions/1437590/typing-python-on-windows-10-version-1903-command-prompt-opens-microsoft-stor)
 
 -   If you get the ‘python’ is not recognized as an internal or external command, operable program or batch file. error, there is something wrong with your Path variable.
 -   Note also that you will have to reopen all command prompt windows in order for changes to the Path variable take effect.
