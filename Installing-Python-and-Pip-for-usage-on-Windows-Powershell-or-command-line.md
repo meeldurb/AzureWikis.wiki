@@ -3,7 +3,7 @@
 
 This document explains how you to successfully install python and pipe for usage on _Windows powershell_ or _Windows command prompt_.
 
-##Check if python is installed
+## Check if not already properly installed
 
 - To check whether you have already installed _Python_, you can run `python` or `python --version` in your windows _command prompt_.
 
@@ -43,5 +43,3 @@ _Python_ is either not installed or the system variable path has not been set pr
 - Make sure you have the latest version of _Pip_ by running `python -m pip install --upgrade pip` in _Windows Powershell_
 
 - Check if the installation was successful by running `python -m pip --version` in your _Windows command prompt_
-
-> Written with [StackEdit](https://stackedit.io/).
