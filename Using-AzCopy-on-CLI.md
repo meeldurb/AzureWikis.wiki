@@ -10,8 +10,8 @@
 
 # Using AzCopy on CLI
 
-1. Open _Windows Powershell_ from the start menu
-2.  Navigate to where you unzipped the AzCopy folder with `cd` untill you reach the folder that contains `.exe` file  For example
+1. Open _Windows Powershell_ from the Windows start menu
+2. Navigate to where you unzipped the AzCopy folder with `cd` untill you reach the folder that contains `.exe` file  For example
 ```
 'C:\Users\[yourusername]\your\local\directory\[...]'
 ```
