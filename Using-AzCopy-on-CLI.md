@@ -69,5 +69,6 @@ For example:
 .\AzCopy.exe copy 'C:\Users\[username]\data\[etc...]' ('[https://[RG].blob.core.windows.net/[containername]/[path/to/directory]'+$token)--recursive=true
 
 ```
-6. If this was succesfull you should see some `INFO` notifications appearing on your screen
-7.  Also a log file is created in your local user directory
+6. If this was successful you should see some `INFO` notifications appearing on your screen
+7. Additionally a log file is created in your local user directory
+8. To check whether your upload was successfull, you could navigate to your Azure Container and blobs.
