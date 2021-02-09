@@ -7,7 +7,7 @@ This document explains how you to successfully install python and pipe for usage
 
 - To check whether you have already installed _Python_, you can run `python` or `python --version` in your windows _command prompt_.
 
-- It is successfully installed when you see a prompt `>>>` or the version appearing. Get out of python on the command line with exit()
+- It is successfully installed when you see a prompt `>>>` or the version appearing. Get out of python on the command line by typing `exit()`
 
 - If you receive a message like: `Python is not recognized as an internal or external command, operable program or batch file.`
 
