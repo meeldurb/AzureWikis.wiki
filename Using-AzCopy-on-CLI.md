@@ -4,7 +4,7 @@
 
 - You can check which version of Powershell you have with `$PSVersionTable.PSVersion`
 
-- Check if Azure CLI is already installed with `az login`. If an error appears, make sure you first follow the __Install Azure CLI__ document.
+- Check if Azure CLI is already installed with `az login`. If an error appears, make sure you first follow the [__Install Azure CLI__ wiki](https://github.com/meeldurb/AzureWikis/wiki/Install-Azure-CLI) .
 
 - Download the `azcopy` executable [here](https://docs.microsoft.com/nl-nl/azure/storage/common/storage-use-azcopy-v10), save it, and _unzip_ it in a folder of your choice. 
 
