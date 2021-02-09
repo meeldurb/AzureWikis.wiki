@@ -1,8 +1,4 @@
 
-# Installing Python and Pip for usage on Windows Powershell or command line
-
--------
-
 ## Introduction
 
 This document explains how you to successfully install python and pipe for usage on _Windows powershell_ or _Windows command prompt_.
