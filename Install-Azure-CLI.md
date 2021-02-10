@@ -19,7 +19,7 @@
 
 This will download and install the latest version of the Azure CLI for Windows. If you already have a version installed, the installer will update the existing version.
 
-2. After the installation is complete, you will need to reopen PowerShell to use the Azure CLI.
+2. After the installation is complete, you will need to **reopen PowerShell** to use the Azure CLI.
 
 3. To upgrade to the latest version run `az upgrade`
 
