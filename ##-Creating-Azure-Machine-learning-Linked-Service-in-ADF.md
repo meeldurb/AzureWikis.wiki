@@ -24,16 +24,19 @@ Service principal ID
 - To acquire service principal ID, [Follow the steps in this wiki](https://github.com/meeldurb/AzureWikis/wiki/Create-keys-&-obtain-Service-Principal-ID)
 - At the end of the process, you will obtain alot of IDs, the correct one is the ApplicationID
 - ApplicationId         : 
+
 `<long string>`
 
 AKV linked Service
 - Create an Azure Key Vault Linked Service
 - hand it a name, in what subscription, and the KV name
+
 `Subscription: <subscription name>` 
 `Azure Key vault name: <key vault name>`
 
 Secret name
 - The secret you've created. [Find the steps in this wiki](https://github.com/meeldurb/AzureWikis/wiki/Create-keys-&-obtain-Service-Principal-ID).
+
 `<secret name>`
 
 Secret version
