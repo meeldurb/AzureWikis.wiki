@@ -25,7 +25,7 @@ This is for cloning/copying a blob in the same storage account, but different co
 2. Copy the SAS token from Azure
 3. Define the SAS token in a variable on _Windows Powershell_ with `$token=` so you can use it for (easier) later reference. For example:
 ```
-$token= ?sv=2021-02-09[...]
+$token='?sv=[...]'
 ```
 4. Retrieve the URL of the container 
 	4.1 Navigate to the container in the Azure portal
