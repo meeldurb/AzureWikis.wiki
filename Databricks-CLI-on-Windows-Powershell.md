@@ -5,7 +5,7 @@ This document explains how you can check whether you already have installed the 
 
 ## Prequisites
 - Have Azure CLI installed. To check this run `az login` on your _Windows Powershell_. If this does not work, find the documentation on how to install Azure CLI in my other wikis.
-- Make sure you have installed **python3**, you could check it by running `python` in your _Windows command prompt_. If your version of python does not show on the command line, find the document on correctly installing python [here](https://dev.azure.com/hsodatascience/Best%20practices%20data%20science/_wiki/wikis/Best-practices-data-science.wiki/9/Install-Python-Pip). 
+- Make sure you have installed **python3**, you could check it by running `python` in your _Windows command prompt_. If your version of python does not show on the command line, find the document on correctly installing python [here](https://github.com/meeldurb/AzureWikis/wiki/Installing-Python-and-Pip-for-usage-on-Windows-Powershell-or-command-line). 
 - Install the latest version of `pip` by running `python -m pip install --upgrade pip` in the _Windows Powershell_ or your _command prompt_. Check if the installation was successful by running `python -m pip --version` in your _command prompt_. If this doesn't work, go to my other wikis to find explanation on how to install pip and python
 
 
