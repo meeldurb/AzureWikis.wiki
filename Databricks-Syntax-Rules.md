@@ -109,8 +109,5 @@ DWH: DIM of Fact Prefixs; translate/re-capitalise to DimFactTheName before writt
   
 Remove all spacing ,if spacing is pressent use the \`\` to prevent errors (under the \~ )
 
-## General notes 
 
-This notebook is a guideline not a rulebook, deviate as you see fit \ necessary <br/>
-Add suggestions if the naming convention gets you into trouble coding <br/>
 
