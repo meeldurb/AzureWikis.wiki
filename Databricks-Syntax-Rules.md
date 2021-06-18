@@ -107,7 +107,7 @@ DWH: DIM of Fact Prefixs; translate/re-capitalise to DimFactTheName before writt
   
 <b> Column Names
   
-Remove all spacing ,if spacing is pressent use the \`\` to prevent errors (under the \~ )
+Remove all spacing ,if spacing is present use the \`\` to prevent errors (under the \~ )
 
 
 
